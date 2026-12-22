@@ -1,0 +1,10 @@
+{
+  "duration_s": 20.0,
+  "cues": [
+    {"name": "01_whisper_opening", "start_s": 0.0, "end_s": 8.0, "target_lufs": -21.0, "mood": "intimate solo piano & warm strings"},
+    {"name": "02_rising_climax", "start_s": 9.2, "end_s": 18.0, "target_lufs": -12.5, "mood": "full brass & timpani swell"}
+  ],
+  "hits": [9.2, 14.0],
+  "silences": [[8.0, 9.2], [18.5, 20.0]],
+  "protect_windows": [[0.0, 3.0]]
+}
