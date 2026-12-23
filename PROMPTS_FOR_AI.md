@@ -49,3 +49,7 @@
    - 所有声明的静默窗口平均低于 `-60 dBFS`
    - 导出关键转场段的 MP3 片段用于试听验收。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/cinematic-orchestra-scoring](https://github.com/diaomaonoble/cinematic-orchestra-scoring) 点个右上角 **Star** 收藏防走丢，后续发新版也能第一时间找到！
